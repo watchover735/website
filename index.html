@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>Kellogg's Chocos - Scroll-Driven Cinematic Experience</title>
+  <meta name="description" content="Experience the rich, chocolatey crunch of Kellogg's Chocos in a cinematic, scroll-driven journey. No Maida, more chocolatey, pure delight in every bowl.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-screen" role="dialog" aria-modal="true" aria-label="Loading Experience">
+    <div class="loader-content">
+      <h1 class="loader-logo">KELLOGG'S CHOCOS</h1>
+      <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <p id="loader-status" class="loader-status">Loading experience... 0%</p>
+    </div>
+  </div>
+
+  <!-- Main Canvas for Frame Rendering -->
+  <canvas id="main-canvas"></canvas>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <span class="indicator-label start-label">Start</span>
+    <div class="indicator-track">
+      <div id="scroll-dot" class="indicator-dot"></div>
+    </div>
+    <span class="indicator-label end-label">End</span>
+  </div>
+
+  <!-- Text Overlays -->
+  <div class="scenes-container">
+    <!-- Scene 4 Overlay -->
+    <div id="scene-4" class="scene-overlay scene-bottom-center">
+      <span class="label-gold">THE MILK BOWL</span>
+      <h2 class="title-serif">Pure. Creamy. Perfect.</h2>
+    </div>
+
+    <!-- Scene 5 Overlay -->
+    <div id="scene-5" class="scene-overlay scene-top-right">
+      <span class="label-gold">THE MIX</span>
+      <h2 class="title-serif">Chocolatey in every spoonful.</h2>
+    </div>
+
+    <!-- Scene 6 Overlay -->
+    <div id="scene-6" class="scene-overlay scene-center">
+      <h2 class="title-bold">MORE CHOCOLATEY</h2>
+      <p class="subtitle-medium">NO MAIDA</p>
+      <span class="label-gold">Kellogg's Chocos — New & Improved</span>
+    </div>
+  </div>
+
+  <!-- Scroll Container (Defines Scroll Height) -->
+  <main class="scroll-container" id="scroll-container">
+    <section class="scroll-section" id="section-trigger"></section>
+  </main>
+  
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">KELLOGG'S</p>
+        <p class="footer-tagline">Nourishing families since 1906</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Chocos</a>
+          <a href="#">Corn Flakes</a>
+          <a href="#">Muesli</a>
+          <a href="#">Special K</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">FAQs</a>
+          <a href="#">Store Locator</a>
+          <a href="#">Nutrition Info</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Kellogg India Pvt. Ltd. All rights reserved.</p>
+      <p>This is a concept website created for demonstration purposes only.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Script -->
+  <script src="./index.js"></script>
+</body>
+</html>
